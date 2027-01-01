@@ -6,8 +6,16 @@
     <atom:link href="https://natto-5hv.pages.dev/feed.xml" rel="self" type="application/rss+xml" />
     <description>1972年京都密約より半世紀。架空の国際機関による活動報告(パロディ)。</description>
     <language>ja</language>
-    <lastBuildDate>Sat, 26 Dec 2026 00:00:03 +0000</lastBuildDate>
+    <lastBuildDate>Fri, 01 Jan 2027 00:00:02 +0000</lastBuildDate>
     <generator>ICEN render_feed.py</generator>
+    <item>
+      <title>「糸引現象」に係る緊急国際協定の締結</title>
+      <link>https://natto-5hv.pages.dev/#activities</link>
+      <guid isPermaLink="false">https://natto-5hv.pages.dev/#2026.12.16-「糸引現象」に係る緊急国際協定の締結</guid>
+      <pubDate>Wed, 16 Dec 2026 12:00:00 +0900</pubDate>
+      <category>Bulletin №95</category>
+      <description>常陸国が誇る伝統的製法への深い敬意を払いつつ、我が協議会は「糸引現象」がもたらす朝の食卓への不可逆的影響を憂慮し、主要加盟国間にて厳格な抑制に向けた国際協定を正式に締結した。</description>
+    </item>
     <item>
       <title>「朝の食卓」における発酵臭検知基準の策定</title>
       <link>https://natto-5hv.pages.dev/#activities</link>
